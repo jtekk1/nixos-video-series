@@ -16,6 +16,7 @@
     ];
 
   services.openssh.enable = true;
+  networking.hostName = "thinkpad";
 
 }
 
