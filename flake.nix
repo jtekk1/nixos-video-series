@@ -11,5 +11,10 @@
         ./hosts/sandbox/configuration.nix
       ];
     };
+    nixosConfigurations.thinkpad = nixpkgs.lib.nixosSystem {
+      modules = [
+        ./hosts/thinkpad/configuration.nix
+      ];
+    };
   };
 }
